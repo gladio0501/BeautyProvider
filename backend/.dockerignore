@@ -1,0 +1,11 @@
+# Dockerignore for FastAPI Backend
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.db
+*.db-journal
+*.log
+.system_generated/
+.agents/
